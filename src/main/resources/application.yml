@@ -1,0 +1,16 @@
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/smarttrip
+    username: root
+    password: Srinivas@8756
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  application:
+    name: SmartTrip
+
+logging:
+  level:
+    root: INFO
